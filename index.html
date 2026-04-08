@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stayle.css">
+    <title>minha aplicação</title>
+</head>
+<body>
+   <h2>Escolha de países</h2>
+
+  <form id="form">
+    <select id="select1" >
+      <option value="">Select 1</option>
+      <option value="Brasil">Brasil</option>
+      <option value="Estados Unidos">Estados Unidos</option>
+      <option value="Espanha">Espanha</option>
+    </select>
+
+      <br>
+
+
+      <input  id="select2" >
+      <br>
+      <input type="text" id="texto">
+      <button type="button" id ="btn" onclick="enviar()" >Enviar</button><br>
+<br>
+<div class="linha">
+      <input type="text" placeholder="Texto 1" id="input1">
+      <span class="icone" onclick="remover(this)">❌</span>
+      <span class="icone" onclick="editar(this)">📄</span>
+    </div>
+<br>
+    <div class="linha">
+      <input type="text" placeholder="Texto 2" id="input2">
+      <span class="icone" onclick="excluir(this)">❌</span>
+      <span class="icone" onclick = "mudar(this)">📄</span>
+    </div>
+    <br><div><textarea id="listaComentario">
+
+      
+    </textarea><span class="icone" onclick="deletar(this)">❌</span>
+      <span class="icone" onclick = "refazer(this)">📄</span></div></div>
+    
+
+  </form>
+ 
+  
+</div>
+<script src="script.js"></script>
+</body>
+</html>
